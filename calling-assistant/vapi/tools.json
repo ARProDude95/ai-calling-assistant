@@ -1,0 +1,32 @@
+[
+  {
+    "type": "function",
+    "async": false,
+    "function": {
+      "name": "check_availability",
+      "description": "Get the boss's free meeting slots for the next 7 days. Returns times with an exact ISO value in brackets.",
+      "parameters": {
+        "type": "object",
+        "properties": {"date_range": {"type": "string", "description": "Optional note on when the caller prefers"}}
+      }
+    },
+    "server": {"url": "https://YOUR-PUBLIC-URL/webhook/vapi"}
+  },
+  {
+    "type": "function",
+    "async": false,
+    "function": {
+      "name": "book_meeting",
+      "description": "Book a slot the caller agreed to. slot must be the exact bracketed ISO value returned by check_availability.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "slot": {"type": "string", "description": "Exact bracketed ISO time, e.g. 2026-12-01T11:00+05:30"},
+          "title": {"type": "string"}
+        },
+        "required": ["slot"]
+      }
+    },
+    "server": {"url": "https://YOUR-PUBLIC-URL/webhook/vapi"}
+  }
+]

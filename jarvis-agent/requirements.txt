@@ -1,0 +1,6 @@
+anthropic>=0.40
+# only for --google:
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.2
+httpx>=0.27
+tzdata

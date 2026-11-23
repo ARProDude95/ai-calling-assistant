@@ -1,0 +1,8 @@
+# secrets and local data: never commit these
+.env
+token.json
+credentials.json
+*.db
+audit.jsonl
+__pycache__/
+.venv/
